@@ -1,0 +1,1 @@
+# FarmAI---Smart-Crop-And-Disease-Advisory
